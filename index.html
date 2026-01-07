@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan Pramuza & Widya</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: #f1f1f1;
+      color: #333;
+      text-align: center;
+    }
+
+    section {
+      padding: 60px 20px;
+    }
+
+    .hero {
+      background: linear-gradient(to bottom, #d9d9d9, #f1f1f1);
+      padding: 100px 20px;
+    }
+
+    h1 {
+      font-size: 34px;
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    h2 {
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .ayat {
+      max-width: 750px;
+      margin: auto;
+      font-style: italic;
+      line-height: 1.8;
+    }
+
+    .detail p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .music-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #777;
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 55px;
+      height: 55px;
+      font-size: 18px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      background: #d9d9d9;
+      padding: 40px 20px;
+      font-size: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- MUSIK -->
+<audio id="musik" autoplay loop>
+  <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">⏸</button>
+
+<section class="hero">
+  <h1>Muhammad Pramuza<br>&<br>Widya Yanti Pasaribu</h1>
+  <p>6 – 7 Februari 2026</p>
+</section>
+
+<section>
+  <h2>بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</h2>
+  <p>Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+</section>
+
+<section class="ayat">
+  <p>
+    “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup
+    dari jenismu sendiri, supaya kamu mendapatkan ketenangan hati, dan dijadikan-Nya
+    di antaramu rasa kasih dan sayang.”
+  </p>
+  <strong>QS. Ar-Rum : 21</strong>
+</section>
+
+<section class="detail">
+  <h2>Detail Acara</h2>
+  <p><strong>Akad Nikah</strong><br>
+    Jumat, 6 Februari 2026</p>
+
+  <p><strong>Resepsi Pernikahan</strong><br>
+    Sabtu, 7 Februari 2026</p>
+
+  <p><strong>Lokasi</strong><br>
+    Medan Marelan</p>
+</section>
+
+<footer>
+  <p>
+    Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila
+    Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.
+  </p>
+  <p>
+    Wassalamu’alaikum Warahmatullahi Wabarakatuh
+  </p>
+</footer>
+
+<script>
+  const musik = document.getElementById("musik");
+  const btn = document.querySelector(".music-btn");
+
+  function toggleMusic() {
+    if (musik.paused) {
+      musik.play();
+      btn.innerHTML = "⏸";
+    } else {
+      musik.pause();
+      btn.innerHTML = "▶";
+    }
+  }
+</script>
+
+</body>
+</html>
